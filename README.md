@@ -48,6 +48,16 @@ https://karasindiedev.getly.page/
 
 ## 👤 Author & Links
 * **Developer:** karasindiedev ([YouTube](https://www.youtube.com/@karasindiedev) | [Discord](https://discord.gg/vt9bCgRgS))
+
+
+
 * **Get PRO Version:** [DubSyncCloneAE PRO on Getly](https://karasindiedev.getly.page/)
 
 ⭐ **If this script saved you hours of manual timeline work, please leave a Star on this repository!**
+
+SUPPORT
+👉 boosty
+https://boosty.to/karasgames 
+👉 patreon
+https://patreon.com/KarasIndieDev 
+
